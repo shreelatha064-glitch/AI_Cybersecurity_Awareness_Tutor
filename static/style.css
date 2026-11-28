@@ -1,0 +1,225 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eef2f7;
+    color: #1e293b;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.app-container {
+    width: 90%;
+    max-width: 850px;
+    height: 90vh;
+    background: white;
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.header {
+    background: #142d4e;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.header p {
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+.chat-container {
+    flex: 1;
+    padding: 25px;
+    overflow-y: auto;
+}
+
+.welcome-section {
+    text-align: center;
+    margin-top: 55px;
+}
+
+.welcome-section h1 {
+    color: #142d4e;
+    margin-bottom: 12px;
+}
+
+.welcome-section p {
+    color: #64748b;
+    margin-bottom: 10px;
+}
+
+.suggestions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.suggestions button {
+    padding: 12px 15px;
+    border: 1px solid #2563eb;
+    background: white;
+    color: #2563eb;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.suggestions button:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.chat-messages {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.message {
+    max-width: 80%;
+    padding: 13px 16px;
+    border-radius: 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: #2563eb;
+    color: white;
+}
+
+.bot-message {
+    align-self: flex-start;
+    background: #e8eef6;
+    color: #1e293b;
+}
+
+.input-area {
+    display: flex;
+    gap: 10px;
+    padding: 18px;
+    border-top: 1px solid #e2e8f0;
+}
+
+.input-area input {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+.input-area input:focus {
+    border-color: #2563eb;
+}
+
+.input-area button {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+.input-area button:hover {
+    background: #1d4ed8;
+}
+
+.input-area button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.loading {
+    color: #64748b;
+    font-style: italic;
+    padding: 10px 0;
+}
+
+.hidden {
+    display: none;
+}
+
+.footer-note {
+    text-align: center;
+    padding: 10px;
+    color: #94a3b8;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .app-container {
+        width: 100%;
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .message {
+        max-width: 92%;
+    }
+
+    .welcome-section {
+        margin-top: 30px;
+    }
+}
+
+/* Multiple-choice quiz options */
+
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 80%;
+    margin: 12px 0 18px;
+}
+
+.quiz-option {
+    padding: 13px 16px;
+    text-align: left;
+    background: white;
+    border: 1px solid #2563eb;
+    border-radius: 10px;
+    color: #1e293b;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quiz-option:hover:not(:disabled) {
+    background: #2563eb;
+    color: white;
+}
+
+.quiz-option:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .quiz-options {
+        max-width: 100%;
+    }
+}

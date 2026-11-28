@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard - AI Cybersecurity Tutor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <header class="header">
+            <div class="logo">🛡️ CyberGuard</div>
+            <p>AI Cybersecurity Awareness Tutor</p>
+        </header>
+
+        <main class="chat-container">
+
+            <div class="welcome-section" id="welcome">
+                <h1>Welcome to CyberGuard!</h1>
+                <p>Your AI-powered cybersecurity learning assistant.</p>
+                <p>Ask questions, explore cyber threats and test your knowledge.</p>
+
+                <div class="suggestions">
+                    <button onclick="sendSuggestion('What is phishing?')">
+                        What is phishing?
+                    </button>
+
+                    <button onclick="sendSuggestion('How can I create a strong password?')">
+                        Password safety
+                    </button>
+
+                    <button onclick="sendSuggestion('Give me a cybersecurity quiz.')">
+                        Take a cybersecurity quiz
+                    </button>
+                </div>
+            </div>
+
+            <div id="chat-messages" class="chat-messages"></div>
+
+            <div id="loading" class="loading hidden">
+                CyberGuard is thinking...
+            </div>
+
+        </main>
+
+        <footer class="input-area">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask anything about cybersecurity..."
+                autocomplete="off"
+            >
+
+            <button id="send-button" onclick="sendMessage()">
+                Send
+            </button>
+        </footer>
+
+        <p class="footer-note">
+            Learn safely. Stay aware. Stay protected.
+        </p>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
